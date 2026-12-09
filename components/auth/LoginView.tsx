@@ -4,7 +4,6 @@
 import { useState } from 'react';
 import { usePortal } from '../../context/PortalContext';
 import { Role } from '../../types/portal';
-import { DownloadButton } from '../shared/DownloadButton';
 
 export function LoginView() {
   const { login, settings, currentRole, logout } = usePortal();
@@ -106,8 +105,8 @@ export function LoginView() {
 
   // Quick demo logins
   const demoLogins = [
-    { label: "Admin", role: "admin" as Role, id: "admin@school.edu", pass: "admin123" },
-    { label: "Student (Alex)", role: "student" as Role, id: "SA12001", pass: "student123" },
+    { label: "Admin (Principal)", role: "admin" as Role, id: "veerr_20069@gmail.com", pass: "admin123" },
+    { label: "Student (Alex)", role: "student" as Role, id: "SA12001", pass: "123456" },
     { label: "Teacher (Dr. Jenkins)", role: "teacher" as Role, id: "EMP001", pass: "teacher123" },
     { label: "Parent of Alex", role: "student" as Role, id: "SA12001", pass: "parent123" },
   ];
@@ -292,9 +291,6 @@ export function LoginView() {
             ))}
           </div>
         </div>
-
-        {/* Download / Install Button */}
-        <DownloadButton />
       </div>
     </div>
   );

@@ -35,9 +35,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       success: true,
-      message: 'OTP sent successfully',
-      // For demo only - remove in production
-      demoOtp: otp
+      message: 'OTP sent successfully'
     });
   } catch (error) {
     console.error('Send OTP error:', error);
